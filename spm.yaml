@@ -1,0 +1,13 @@
+name: "writing-shape"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Writing, exploit: shape raw material into an article, paragraph by paragraph."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/in-progress/writing-shape"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-shape"
